@@ -10,6 +10,10 @@ This is the shared handoff log for AI agents working in this repository. It reco
 
 ## History
 
+### 2026-12-18
+
+- Added `AGENTS.md` with shared working rules and `TASKS.md` with current ownership and next steps.
+
 ### 2026-12-16
 
 - Aboubakr connected his agent to GitHub and verified that it can commit and push changes to this repository.
